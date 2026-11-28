@@ -16,9 +16,9 @@ The MySQL driver provides a reliable and high-performance connectivity to MySQL 
 | |   Version    |
 |:---|:------------:|
 |Ballerina Language | **2201.8.0** |
-|MySQL Driver* |  **8.2.0**   |
+|MySQL Driver* |  **9.7.0**   |
 
-> *MySQL Connector/J 8.0 is released under GPLv2 License.
+> *MySQL Connector/J is released under GPLv2 License.
 
 ## Usage
 
